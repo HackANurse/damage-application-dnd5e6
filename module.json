@@ -1,10 +1,10 @@
 {
     "id": "damage-application",
     "title": "Damage Application (dnd5e 6 compatibility fork)",
-    "version": "14.0.2",
+    "version": "14.0.3",
     "url": "https://github.com/HackANurse/damage-application-dnd5e6",
     "manifest": "https://raw.githubusercontent.com/HackANurse/damage-application-dnd5e6/main/module.json",
-    "download": "https://raw.githubusercontent.com/HackANurse/damage-application-dnd5e6/main/releases/damage-application-14.0.2.zip",
+    "download": "https://github.com/HackANurse/damage-application-dnd5e6/releases/download/v14.0.3/damage-application-14.0.3.zip",
     "authors": [
         {
             "name": "Zhell",

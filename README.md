@@ -20,7 +20,7 @@ In Foundry VTT, open **Add-on Modules → Install Module**, paste this URL into 
 https://raw.githubusercontent.com/HackANurse/damage-application-dnd5e6/main/module.json
 ```
 
-Alternatively, download the [installable ZIP](https://raw.githubusercontent.com/HackANurse/damage-application-dnd5e6/main/releases/damage-application-14.0.2.zip) and extract its contents into `Data/modules/damage-application/`, then restart Foundry. This fork uses the original module ID, so it replaces the original installation and cannot run alongside it.
+Alternatively, download the [installable ZIP](https://github.com/HackANurse/damage-application-dnd5e6/releases/download/v14.0.3/damage-application-14.0.3.zip) and extract its contents into `Data/modules/damage-application/`, then restart Foundry. This fork uses the original module ID, so it replaces the original installation and cannot run alongside it.
 
 ## Source and updates
 
